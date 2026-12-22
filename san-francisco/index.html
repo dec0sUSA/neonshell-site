@@ -23,6 +23,7 @@
   <meta name="twitter:description" content="LED billboard trucks and CyberDeck '25 Screens with a driver for San Francisco and the Bay Area. Plan conference weeks around SF street rules. Get a quote.">
   <meta name="twitter:image" content="https://neonshellagency.com/assets/og-card.jpg">
   <style>
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -863,6 +864,67 @@
     .cyberdeck-section .cyberdeck-body:last-of-type { margin-bottom: 0; }
     .cyberdeck-section .cta-pair { margin-top: var(--space-3); }
 
+
+    .markets-sub a,
+    .markets a,
+    .faq-sec a,
+    .cyberdeck-section a,
+    .markets-nav a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+    }
+    .markets-sub a:hover,
+    .markets-sub a:focus-visible,
+    .markets a:hover,
+    .markets a:focus-visible,
+    .faq-sec a:hover,
+    .faq-sec a:focus-visible,
+    .cyberdeck-section a:hover,
+    .cyberdeck-section a:focus-visible,
+    .markets-nav a:hover,
+    .markets-nav a:focus-visible {
+      color: var(--lavender);
+      outline: none;
+    }
+    .markets a { color: var(--lavender); }
+    .faq-sec details {
+      margin: 0 0 0.75rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .faq-sec summary {
+      cursor: pointer;
+      list-style: none;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+    .faq-sec summary::-webkit-details-marker { display: none; }
+    .faq-sec summary h3 {
+      font-size: clamp(0.9rem, 2.6vw, 0.95rem);
+      font-weight: 600;
+      color: var(--lavender);
+      text-shadow: 0 0 8px rgba(216, 180, 254, 0.3);
+      letter-spacing: 0.02em;
+    }
+    .faq-sec details[open] summary h3 { color: var(--cyan); }
+    .faq-sec details p {
+      margin-top: 0.55rem;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .markets-nav {
+      margin: 0.85rem 0 0.35rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .cyberdeck-section .cyberdeck-body a { color: #7af3ff; }
+
     /* Short phone viewports: keep Get my quote clear of the sticky bar */
     @media (max-width: 430px) and (max-height: 720px) {
       .quote-sec { margin-top: var(--space-3); scroll-margin-top: 0; }
@@ -879,128 +941,120 @@
         scroll-margin-bottom: calc(var(--sticky-bar-h) + 1rem + env(safe-area-inset-bottom, 0px));
       }
     }
-
-    /* FAQ */
-    .faq-sec details {
-      margin: 0 0 0.75rem;
-      padding: 0.95rem 1rem;
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      text-align: left;
-    }
-    .faq-sec summary {
-      cursor: pointer;
-      list-style: none;
-      min-height: 44px;
-      display: flex;
-      align-items: center;
-    }
-    .faq-sec summary::-webkit-details-marker { display: none; }
-    .faq-sec summary h3 {
-      font-size: clamp(0.9rem, 2.6vw, 0.95rem);
-      font-weight: 600;
-      color: var(--lavender);
-      text-shadow: 0 0 8px rgba(216, 180, 254, 0.3);
-    }
-    .faq-sec details p {
-      margin-top: 0.55rem;
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.65;
-    }
-    .faq-sec a,
-    .markets-sub a,
-    .markets a,
-    .market-links a,
-    .cyberdeck-section a {
-      color: var(--cyan);
-      text-decoration: none;
-      text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
-    }
-    .faq-sec a:hover,
-    .faq-sec a:focus-visible,
-    .markets-sub a:hover,
-    .markets-sub a:focus-visible,
-    .markets a:hover,
-    .markets a:focus-visible,
-    .market-links a:hover,
-    .market-links a:focus-visible,
-    .cyberdeck-section a:hover,
-    .cyberdeck-section a:focus-visible {
-      color: #f3e8ff;
-      outline: 2px solid var(--cyan);
-      outline-offset: 2px;
-    }
-    .market-links {
-      margin: 0.35rem 0 0.75rem;
-      font-size: clamp(0.75rem, 2.2vw, 0.8rem);
-      color: var(--dim);
-    }
-
-    .sf-page { text-align: left; }
-    .sf-page header { text-align: center; }
+  
     .breadcrumb {
       margin: 0 0 1.25rem;
-      font-size: 0.85rem;
-      color: var(--dim);
-      text-align: left;
-    }
-    .breadcrumb a { color: var(--cyan); text-decoration: none; }
-    .sf-lead, .sf-page section p, .sf-page li, .sf-page .faq-sec p {
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.65;
-    }
-    .sf-page h1 { text-align: center; }
-    .sf-page h3 {
-      font-size: clamp(0.9rem, 2.6vw, 0.95rem);
-      font-weight: 600;
-      color: var(--lavender);
-      margin: 1rem 0 0.35rem;
-      text-shadow: 0 0 8px rgba(216, 180, 254, 0.3);
-    }
-    .sf-page ul { padding-left: 1.15rem; margin: 0.5rem 0 0.75rem; }
-    .sf-page a { color: var(--cyan); }
-    .sf-page a.cta { color: var(--bg); }
-    .sf-page a.cta-secondary { color: var(--lavender); }
-    .sf-page a.cta-secondary:hover,
-    .sf-page a.cta-secondary:focus-visible { color: var(--bg); }
-    .sf-page .sticky-cta-quote { color: var(--lavender); }
-    .sf-page .sticky-cta-call { color: #061015; }
-    @media (max-width: 767px) {
-      .sf-page header .cta-row {
-        flex-direction: column;
-        flex-wrap: wrap;
-        align-items: stretch;
-      }
-      .sf-page header .cta-row .cta,
-      .sf-page header .cta.beeper {
-        width: 100%;
-        white-space: normal;
-        font-size: 0.95rem;
-        padding: 0.9rem 1rem;
-      }
-    }
-    .sf-table-wrap { overflow-x: auto; margin: 0.75rem 0; }
-    .sf-table {
-      width: 100%;
-      border-collapse: collapse;
       font-size: 0.9rem;
       color: var(--muted);
+      text-align: left;
     }
-    .sf-table th, .sf-table td {
+    .breadcrumb a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .sf-lead, .sf-copy p, .sf-copy li, .sf-copy td, .sf-copy th {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .sf-lead { margin: 0 auto 1rem; max-width: 60ch; }
+    .sf-copy { text-align: left; }
+    .sf-copy h3 {
+      font-size: clamp(0.95rem, 2.8vw, 1.05rem);
+      font-weight: 600;
+      color: var(--lavender);
+      text-shadow: 0 0 8px rgba(216, 180, 254, 0.3);
+      margin: 1.15rem 0 0.4rem;
+      letter-spacing: 0.02em;
+    }
+    .sf-copy p { margin: 0 0 0.85rem; max-width: 68ch; }
+    .sf-copy ul, .sf-copy ol { margin: 0 0 0.95rem 1.15rem; }
+    .sf-copy li { margin: 0.3rem 0; }
+    .sf-copy a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+    }
+    .sf-copy a:hover, .sf-copy a:focus-visible { color: var(--lavender); outline: none; }
+    .sf-copy a.cta { color: var(--bg); text-decoration: none; }
+    .sf-copy a.cta-secondary { color: var(--lavender); }
+    .sf-copy a.cta:hover, .sf-copy a.cta:focus-visible { color: var(--bg); text-decoration: none; }
+    .sf-copy a.cta-secondary:hover, .sf-copy a.cta-secondary:focus-visible { color: var(--bg); text-decoration: none; }
+    .sf-copy strong { color: var(--lavender); font-weight: 600; }
+    .cal-wrap { overflow-x: auto; margin: 0 0 0.95rem; }
+    .cal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .cal-table th, .cal-table td {
       border: 1px solid var(--border);
       padding: 0.55rem 0.65rem;
       text-align: left;
       vertical-align: top;
     }
-    .sf-table th {
-      color: var(--lavender);
+    .cal-table th {
+      color: var(--cyan);
       background: var(--bg-elev);
+      font-weight: 600;
     }
-    .sf-cta-line { margin: 1rem 0 0.25rem; }
-    .sf-page .cta-row { padding-left: 0; padding-right: 0; }
+    .sf-page header { text-align: center; padding-bottom: 0.5rem; }
+    .sf-page header .sf-lead, .sf-page header .breadcrumb, .sf-page header .sf-page-nav { text-align: left; }
+    .sf-page h1 { text-align: center; }
+    .sf-page-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1rem;
+      margin: 0 0 1rem;
+      font-size: 0.9rem;
+    }
+    .sf-page-nav a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .sf-page-nav a:hover, .sf-page-nav a:focus-visible { color: var(--lavender); outline: none; }
+    .sf-page header .cta-row {
+      padding-left: 0;
+      padding-right: 0;
+    }
+    @media (min-width: 768px) {
+      .sf-page header .cta-row {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        padding: 0.35rem 0 0.5rem;
+      }
+      .sf-page header .cta-row .cta,
+      .sf-page header .cta.beeper {
+        width: auto;
+        flex: 0 0 auto;
+        white-space: nowrap;
+      }
+    }
+    @media (max-width: 767px) {
+      .sf-page header .cta-row {
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: stretch;
+        padding: 0.35rem 0 0.5rem;
+      }
+      .sf-page header .cta-row .cta,
+      .sf-page header .cta.beeper {
+        width: 100%;
+        max-width: 100%;
+        white-space: normal;
+        font-size: 0.95rem;
+        line-height: 1.3;
+        min-height: 52px;
+        padding: 0.85rem 1rem;
+      }
+    }
   </style>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="/assets/favicon-512.png">
@@ -1025,7 +1079,7 @@
       "@id": "https://neonshellagency.com/san-francisco/#service",
       "name": "LED billboard truck rental in San Francisco",
       "serviceType": "LED billboard truck rental",
-      "description": "LED billboard trucks and CyberDeck '25 Screens are available in San Francisco and the Bay Area with a driver. Includes the truck, a driver, 8–12 hours of looped playback, GPS tracking and photo proof. SF requests are planned around San Francisco street rules.",
+      "description": "LED billboard trucks and CyberDeck '25 Screens are available in San Francisco and the Bay Area, with a driver. Includes the truck, a driver, 8–12 hours of looped playback, GPS tracking and photo proof. SF requests are planned around San Francisco street rules.",
       "url": "https://neonshellagency.com/san-francisco/",
       "provider": { "@id": "https://neonshellagency.com/#business" },
       "areaServed": [
@@ -1036,8 +1090,8 @@
         "@type": "OfferCatalog",
         "name": "Neon Shell formats",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "LED Billboard Truck Rental", "description": "LED billboard truck with a driver, 8–12 hours of looped playback, GPS tracking and photo proof." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CyberDeck '25 Screens", "description": "Neon Shell's LED billboard truck for events with a large fold-out video screen. CyberDeck '25 Screens is available in San Francisco." } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "LED Billboard Truck Rental", "description": "LED billboard truck with a driver, 8–12 hours of looped playback, GPS tracking and photo proof. Available in San Francisco." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CyberDeck '25 Screens", "description": "CyberDeck '25 Screens is available in San Francisco. Neon Shell's LED billboard truck for events with a large fold-out video screen. Includes the truck, a driver, GPS tracking and photo proof." } }
         ]
       }
     },
@@ -1053,9 +1107,9 @@
       "@type": "FAQPage",
       "@id": "https://neonshellagency.com/san-francisco/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "Can I rent an LED billboard truck in San Francisco?", "acceptedAnswer": { "@type": "Answer", "text": "Neon Shell rents LED billboard trucks and CyberDeck '25 Screens with a driver for San Francisco and the Bay Area. Both are available in San Francisco. Because San Francisco regulates advertising vehicles on its streets, we confirm what is possible for your location, dates and message before you book." } },
+        { "@type": "Question", "name": "Can I rent an LED billboard truck or CyberDeck '25 Screens in San Francisco?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. LED billboard trucks and CyberDeck '25 Screens are available in San Francisco and the Bay Area. Because San Francisco regulates advertising vehicles on its streets, we confirm what is possible for your location, dates and message before you book." } },
         { "@type": "Question", "name": "What is included?", "acceptedAnswer": { "@type": "Answer", "text": "Every booking includes the truck, a driver, 8–12 hours of looped playback, GPS tracking and photo proof." } },
-        { "@type": "Question", "name": "What are CyberDeck '25 Screens?", "acceptedAnswer": { "@type": "Answer", "text": "CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. CyberDeck '25 Screens is available in San Francisco. It includes the truck, a driver, GPS tracking and photo proof." } },
+        { "@type": "Question", "name": "What are CyberDeck '25 Screens?", "acceptedAnswer": { "@type": "Answer", "text": "CyberDeck '25 Screens is available in San Francisco. It is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. It includes the truck, a driver, GPS tracking and photo proof." } },
         { "@type": "Question", "name": "Are billboard trucks allowed on San Francisco streets?", "acceptedAnswer": { "@type": "Answer", "text": "San Francisco Police Code § 680 prohibits operating commercial advertising vehicles on city streets and states that it is not meant to regulate non-commercial speech. SF Transportation Code § 7.2.81 prohibits parking a vehicle to display a commercial advertising sign on public streets or in public or private parking lots. This is a summary, not legal advice." } },
         { "@type": "Question", "name": "Can a truck run during the J.P. Morgan Healthcare Conference in January 2027?", "acceptedAnswer": { "@type": "Answer", "text": "The 45th Annual J.P. Morgan Healthcare Conference runs January 11–14, 2027 in San Francisco. Share your dates, locations and message and we will confirm what is possible under SF rules." } },
         { "@type": "Question", "name": "Can I book a truck for Moscone Center events like GDC or RSA Conference?", "acceptedAnswer": { "@type": "Answer", "text": "GDC Festival of Gaming 2027 runs March 1–4, 2027 and RSA Conference 2027 runs April 5–8, 2027, both at Moscone Center. The same SF rules apply, so we confirm the details of your request before booking." } },
@@ -1085,53 +1139,55 @@
 </style><defs><linearGradient id="nsl-shellg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4dff"/><stop offset="1" stop-color="#b98cff"/></linearGradient><filter id="nsl-gBig" x="-20%" y="-60%" width="140%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15"/></filter><filter id="nsl-gMid" x="-20%" y="-60%" width="140%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4.5"/></filter><filter id="nsl-gTr" x="-20%" y="-60%" width="140%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><g id="nsl-gs"><path d="M115.04,69.20 C107.60,83.60 121.24,107.60 107.60,130.00 C96.44,147.60 69.16,147.60 61.72,130.00 C56.76,115.60 65.44,102.80 76.60,101.20 C89.00,98.00 96.44,83.60 115.04,69.20 Z" fill="none" stroke="#ff4dff" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.04,98.00 C96.44,102.80 111.32,99.60 112.56,90.00 M72.88,112.40 C89.00,122.00 111.32,118.80 115.04,107.60 " fill="none" stroke="#ff4dff" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.00,90.00 L162.80,114.00 L140.00,138.00" fill="none" stroke="#22d3ee" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M205.5 144.0V92.4H218.3V101.5H218.8Q220.5 97.3 224.05 94.25Q227.6 91.19999999999999 233.9 91.19999999999999Q241.5 91.19999999999999 246.25 96.25Q251.0 101.3 251.0 110.69999999999999V144.0H238.2V112.5Q238.2 101.3 228.5 101.3Q226.5 101.3 224.7 101.8Q222.9 102.3 221.45 103.35Q220.0 104.4 219.15 105.9Q218.3 107.4 218.3 109.5V144.0Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M288.2 145.2Q282.0 145.2 277.2 143.3Q272.4 141.4 269.15 137.9Q265.9 134.4 264.2 129.45Q262.5 124.5 262.5 118.3Q262.5 112.0 264.25 107.0Q266.0 102.0 269.2 98.5Q272.4 95.0 276.95 93.1Q281.5 91.19999999999999 287.2 91.19999999999999Q292.8 91.19999999999999 297.3 93.05Q301.8 94.9 304.95000000000005 98.3Q308.1 101.69999999999999 309.8 106.5Q311.5 111.3 311.5 117.1V121.3H275.3V122.6Q275.3 128.2 278.8 131.64999999999998Q282.3 135.1 288.6 135.1Q293.4 135.1 296.85 133.14999999999998Q300.3 131.2 302.6 128.0L309.9 135.3Q307.1 139.4 301.75 142.3Q296.4 145.2 288.2 145.2ZM287.3 100.6Q281.9 100.6 278.6 104.0Q275.3 107.4 275.3 113.0V113.7H298.7V112.8Q298.7 107.19999999999999 295.65 103.89999999999999Q292.6 100.6 287.3 100.6Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M346.0 145.2Q340.1 145.2 335.45000000000005 143.3Q330.8 141.4 327.55 137.9Q324.3 134.4 322.55 129.4Q320.8 124.4 320.8 118.2Q320.8 112.0 322.55 107.0Q324.3 102.0 327.55 98.5Q330.8 95.0 335.45000000000005 93.1Q340.1 91.19999999999999 346.0 91.19999999999999Q351.8 91.19999999999999 356.5 93.1Q361.2 95.0 364.45 98.5Q367.7 102.0 369.45 107.0Q371.2 112.0 371.2 118.2Q371.2 124.4 369.45 129.4Q367.7 134.4 364.45 137.9Q361.2 141.4 356.5 143.3Q351.8 145.2 346.0 145.2ZM346.0 135.4Q351.5 135.4 354.7 132.05Q357.9 128.7 357.9 122.2V114.2Q357.9 107.69999999999999 354.7 104.35Q351.5 101.0 346.0 101.0Q340.5 101.0 337.3 104.35Q334.1 107.69999999999999 334.1 114.2V122.2Q334.1 128.7 337.3 132.05Q340.5 135.4 346.0 135.4Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M382.5 144.0V92.4H395.3V101.5H395.8Q397.5 97.3 401.05 94.25Q404.6 91.19999999999999 410.9 91.19999999999999Q418.5 91.19999999999999 423.25 96.25Q428.0 101.3 428.0 110.69999999999999V144.0H415.2V112.5Q415.2 101.3 405.5 101.3Q403.5 101.3 401.7 101.8Q399.9 102.3 398.45 103.35Q397.0 104.4 396.15 105.9Q395.3 107.4 395.3 109.5V144.0Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M500.0 145.2Q491.5 145.2 485.29999999999995 142.55Q479.09999999999997 139.9 475.59999999999997 135.4L483.09999999999997 128.6Q486.3 132.1 490.45 134.0Q494.59999999999997 135.9 500.09999999999997 135.9Q504.9 135.9 507.79999999999995 134.3Q510.7 132.7 510.7 129.4Q510.7 126.6 508.75 125.6Q506.8 124.6 503.59999999999997 124.1L495.3 122.8Q492.09999999999997 122.3 489.04999999999995 121.35Q486.0 120.4 483.65 118.7Q481.3 117.0 479.9 114.35Q478.5 111.69999999999999 478.5 107.9Q478.5 99.8 484.54999999999995 95.5Q490.59999999999997 91.19999999999999 501.2 91.19999999999999Q508.7 91.19999999999999 513.95 93.3Q519.2 95.4 522.6 99.19999999999999L515.9 106.6Q513.7 104.19999999999999 510.05 102.35Q506.4 100.5 500.8 100.5Q491.0 100.5 491.0 106.6Q491.0 109.4 493.0 110.45Q495.0 111.5 498.2 112.0L506.4 113.3Q509.7 113.8 512.75 114.75Q515.8 115.7 518.15 117.4Q520.5 119.1 521.9 121.69999999999999Q523.3 124.3 523.3 128.1Q523.3 136.1 517.15 140.64999999999998Q511.0 145.2 500.0 145.2Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M536.7 70.0H549.5V101.5H550.0Q551.7 97.3 555.25 94.25Q558.8000000000001 91.19999999999999 565.1 91.19999999999999Q572.7 91.19999999999999 577.45 96.25Q582.2 101.3 582.2 110.69999999999999V144.0H569.4000000000001V112.5Q569.4000000000001 101.3 559.7 101.3Q557.7 101.3 555.9000000000001 101.8Q554.1 102.3 552.6500000000001 103.35Q551.2 104.4 550.35 105.9Q549.5 107.4 549.5 109.5V144.0H536.7Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M619.4000000000001 145.2Q613.2 145.2 608.4000000000001 143.3Q603.6 141.4 600.35 137.9Q597.1 134.4 595.4000000000001 129.45Q593.7 124.5 593.7 118.3Q593.7 112.0 595.45 107.0Q597.2 102.0 600.4000000000001 98.5Q603.6 95.0 608.1500000000001 93.1Q612.7 91.19999999999999 618.4000000000001 91.19999999999999Q624.0 91.19999999999999 628.5 93.05Q633.0 94.9 636.1500000000001 98.3Q639.3000000000001 101.69999999999999 641.0 106.5Q642.7 111.3 642.7 117.1V121.3H606.5V122.6Q606.5 128.2 610.0 131.64999999999998Q613.5 135.1 619.8000000000001 135.1Q624.6 135.1 628.05 133.14999999999998Q631.5 131.2 633.8000000000001 128.0L641.1 135.3Q638.3000000000001 139.4 632.95 142.3Q627.6 145.2 619.4000000000001 145.2ZM618.5 100.6Q613.1 100.6 609.8 104.0Q606.5 107.4 606.5 113.0V113.7H629.9000000000001V112.8Q629.9000000000001 107.19999999999999 626.8500000000001 103.89999999999999Q623.8000000000001 100.6 618.5 100.6Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M654.4000000000001 133.9H670.8000000000001V80.1H654.4000000000001V70.0H683.6V133.9H700.1V144.0H654.4000000000001Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M713.4000000000001 133.9H729.8000000000001V80.1H713.4000000000001V70.0H742.6V133.9H759.1V144.0H713.4000000000001Z" fill="#a855f7" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g id="nsl-gd"><rect x="777.20" y="68.00" width="50.00" height="84.00" rx="5.00" fill="#22d3ee" stroke="#22d3ee" stroke-width="10"/></g></defs><g class="nsl-breathe" opacity=".46" filter="url(#nsl-gBig)"><use href="#nsl-gs"/></g><g opacity=".72" filter="url(#nsl-gMid)"><use href="#nsl-gs"/></g><path d="M115.04,69.20 C107.60,83.60 121.24,107.60 107.60,130.00 C96.44,147.60 69.16,147.60 61.72,130.00 C56.76,115.60 65.44,102.80 76.60,101.20 C89.00,98.00 96.44,83.60 115.04,69.20 Z" fill="none" stroke="url(#nsl-shellg)" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.04,98.00 C96.44,102.80 111.32,99.60 112.56,90.00 M72.88,112.40 C89.00,122.00 111.32,118.80 115.04,107.60 " fill="none" stroke="url(#nsl-shellg)" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.00,90.00 L162.80,114.00 L140.00,138.00" fill="none" stroke="#22d3ee" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M205.5 144.0V92.4H218.3V101.5H218.8Q220.5 97.3 224.05 94.25Q227.6 91.19999999999999 233.9 91.19999999999999Q241.5 91.19999999999999 246.25 96.25Q251.0 101.3 251.0 110.69999999999999V144.0H238.2V112.5Q238.2 101.3 228.5 101.3Q226.5 101.3 224.7 101.8Q222.9 102.3 221.45 103.35Q220.0 104.4 219.15 105.9Q218.3 107.4 218.3 109.5V144.0Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M288.2 145.2Q282.0 145.2 277.2 143.3Q272.4 141.4 269.15 137.9Q265.9 134.4 264.2 129.45Q262.5 124.5 262.5 118.3Q262.5 112.0 264.25 107.0Q266.0 102.0 269.2 98.5Q272.4 95.0 276.95 93.1Q281.5 91.19999999999999 287.2 91.19999999999999Q292.8 91.19999999999999 297.3 93.05Q301.8 94.9 304.95000000000005 98.3Q308.1 101.69999999999999 309.8 106.5Q311.5 111.3 311.5 117.1V121.3H275.3V122.6Q275.3 128.2 278.8 131.64999999999998Q282.3 135.1 288.6 135.1Q293.4 135.1 296.85 133.14999999999998Q300.3 131.2 302.6 128.0L309.9 135.3Q307.1 139.4 301.75 142.3Q296.4 145.2 288.2 145.2ZM287.3 100.6Q281.9 100.6 278.6 104.0Q275.3 107.4 275.3 113.0V113.7H298.7V112.8Q298.7 107.19999999999999 295.65 103.89999999999999Q292.6 100.6 287.3 100.6Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M346.0 145.2Q340.1 145.2 335.45000000000005 143.3Q330.8 141.4 327.55 137.9Q324.3 134.4 322.55 129.4Q320.8 124.4 320.8 118.2Q320.8 112.0 322.55 107.0Q324.3 102.0 327.55 98.5Q330.8 95.0 335.45000000000005 93.1Q340.1 91.19999999999999 346.0 91.19999999999999Q351.8 91.19999999999999 356.5 93.1Q361.2 95.0 364.45 98.5Q367.7 102.0 369.45 107.0Q371.2 112.0 371.2 118.2Q371.2 124.4 369.45 129.4Q367.7 134.4 364.45 137.9Q361.2 141.4 356.5 143.3Q351.8 145.2 346.0 145.2ZM346.0 135.4Q351.5 135.4 354.7 132.05Q357.9 128.7 357.9 122.2V114.2Q357.9 107.69999999999999 354.7 104.35Q351.5 101.0 346.0 101.0Q340.5 101.0 337.3 104.35Q334.1 107.69999999999999 334.1 114.2V122.2Q334.1 128.7 337.3 132.05Q340.5 135.4 346.0 135.4Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M382.5 144.0V92.4H395.3V101.5H395.8Q397.5 97.3 401.05 94.25Q404.6 91.19999999999999 410.9 91.19999999999999Q418.5 91.19999999999999 423.25 96.25Q428.0 101.3 428.0 110.69999999999999V144.0H415.2V112.5Q415.2 101.3 405.5 101.3Q403.5 101.3 401.7 101.8Q399.9 102.3 398.45 103.35Q397.0 104.4 396.15 105.9Q395.3 107.4 395.3 109.5V144.0Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M500.0 145.2Q491.5 145.2 485.29999999999995 142.55Q479.09999999999997 139.9 475.59999999999997 135.4L483.09999999999997 128.6Q486.3 132.1 490.45 134.0Q494.59999999999997 135.9 500.09999999999997 135.9Q504.9 135.9 507.79999999999995 134.3Q510.7 132.7 510.7 129.4Q510.7 126.6 508.75 125.6Q506.8 124.6 503.59999999999997 124.1L495.3 122.8Q492.09999999999997 122.3 489.04999999999995 121.35Q486.0 120.4 483.65 118.7Q481.3 117.0 479.9 114.35Q478.5 111.69999999999999 478.5 107.9Q478.5 99.8 484.54999999999995 95.5Q490.59999999999997 91.19999999999999 501.2 91.19999999999999Q508.7 91.19999999999999 513.95 93.3Q519.2 95.4 522.6 99.19999999999999L515.9 106.6Q513.7 104.19999999999999 510.05 102.35Q506.4 100.5 500.8 100.5Q491.0 100.5 491.0 106.6Q491.0 109.4 493.0 110.45Q495.0 111.5 498.2 112.0L506.4 113.3Q509.7 113.8 512.75 114.75Q515.8 115.7 518.15 117.4Q520.5 119.1 521.9 121.69999999999999Q523.3 124.3 523.3 128.1Q523.3 136.1 517.15 140.64999999999998Q511.0 145.2 500.0 145.2Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M536.7 70.0H549.5V101.5H550.0Q551.7 97.3 555.25 94.25Q558.8000000000001 91.19999999999999 565.1 91.19999999999999Q572.7 91.19999999999999 577.45 96.25Q582.2 101.3 582.2 110.69999999999999V144.0H569.4000000000001V112.5Q569.4000000000001 101.3 559.7 101.3Q557.7 101.3 555.9000000000001 101.8Q554.1 102.3 552.6500000000001 103.35Q551.2 104.4 550.35 105.9Q549.5 107.4 549.5 109.5V144.0H536.7Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M619.4000000000001 145.2Q613.2 145.2 608.4000000000001 143.3Q603.6 141.4 600.35 137.9Q597.1 134.4 595.4000000000001 129.45Q593.7 124.5 593.7 118.3Q593.7 112.0 595.45 107.0Q597.2 102.0 600.4000000000001 98.5Q603.6 95.0 608.1500000000001 93.1Q612.7 91.19999999999999 618.4000000000001 91.19999999999999Q624.0 91.19999999999999 628.5 93.05Q633.0 94.9 636.1500000000001 98.3Q639.3000000000001 101.69999999999999 641.0 106.5Q642.7 111.3 642.7 117.1V121.3H606.5V122.6Q606.5 128.2 610.0 131.64999999999998Q613.5 135.1 619.8000000000001 135.1Q624.6 135.1 628.05 133.14999999999998Q631.5 131.2 633.8000000000001 128.0L641.1 135.3Q638.3000000000001 139.4 632.95 142.3Q627.6 145.2 619.4000000000001 145.2ZM618.5 100.6Q613.1 100.6 609.8 104.0Q606.5 107.4 606.5 113.0V113.7H629.9000000000001V112.8Q629.9000000000001 107.19999999999999 626.8500000000001 103.89999999999999Q623.8000000000001 100.6 618.5 100.6Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M654.4000000000001 133.9H670.8000000000001V80.1H654.4000000000001V70.0H683.6V133.9H700.1V144.0H654.4000000000001Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M713.4000000000001 133.9H729.8000000000001V80.1H713.4000000000001V70.0H742.6V133.9H759.1V144.0H713.4000000000001Z" fill="#d8b4fe" stroke="#f3e8ff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><g class="nsl-trace" filter="url(#nsl-gTr)"><path class="nsl-tr" pathLength="100" d="M115.04,69.20 C107.60,83.60 121.24,107.60 107.60,130.00 C96.44,147.60 69.16,147.60 61.72,130.00 C56.76,115.60 65.44,102.80 76.60,101.20 C89.00,98.00 96.44,83.60 115.04,69.20 Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M205.5 144.0V92.4H218.3V101.5H218.8Q220.5 97.3 224.05 94.25Q227.6 91.19999999999999 233.9 91.19999999999999Q241.5 91.19999999999999 246.25 96.25Q251.0 101.3 251.0 110.69999999999999V144.0H238.2V112.5Q238.2 101.3 228.5 101.3Q226.5 101.3 224.7 101.8Q222.9 102.3 221.45 103.35Q220.0 104.4 219.15 105.9Q218.3 107.4 218.3 109.5V144.0Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M288.2 145.2Q282.0 145.2 277.2 143.3Q272.4 141.4 269.15 137.9Q265.9 134.4 264.2 129.45Q262.5 124.5 262.5 118.3Q262.5 112.0 264.25 107.0Q266.0 102.0 269.2 98.5Q272.4 95.0 276.95 93.1Q281.5 91.19999999999999 287.2 91.19999999999999Q292.8 91.19999999999999 297.3 93.05Q301.8 94.9 304.95000000000005 98.3Q308.1 101.69999999999999 309.8 106.5Q311.5 111.3 311.5 117.1V121.3H275.3V122.6Q275.3 128.2 278.8 131.64999999999998Q282.3 135.1 288.6 135.1Q293.4 135.1 296.85 133.14999999999998Q300.3 131.2 302.6 128.0L309.9 135.3Q307.1 139.4 301.75 142.3Q296.4 145.2 288.2 145.2ZM287.3 100.6Q281.9 100.6 278.6 104.0Q275.3 107.4 275.3 113.0V113.7H298.7V112.8Q298.7 107.19999999999999 295.65 103.89999999999999Q292.6 100.6 287.3 100.6Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M346.0 145.2Q340.1 145.2 335.45000000000005 143.3Q330.8 141.4 327.55 137.9Q324.3 134.4 322.55 129.4Q320.8 124.4 320.8 118.2Q320.8 112.0 322.55 107.0Q324.3 102.0 327.55 98.5Q330.8 95.0 335.45000000000005 93.1Q340.1 91.19999999999999 346.0 91.19999999999999Q351.8 91.19999999999999 356.5 93.1Q361.2 95.0 364.45 98.5Q367.7 102.0 369.45 107.0Q371.2 112.0 371.2 118.2Q371.2 124.4 369.45 129.4Q367.7 134.4 364.45 137.9Q361.2 141.4 356.5 143.3Q351.8 145.2 346.0 145.2ZM346.0 135.4Q351.5 135.4 354.7 132.05Q357.9 128.7 357.9 122.2V114.2Q357.9 107.69999999999999 354.7 104.35Q351.5 101.0 346.0 101.0Q340.5 101.0 337.3 104.35Q334.1 107.69999999999999 334.1 114.2V122.2Q334.1 128.7 337.3 132.05Q340.5 135.4 346.0 135.4Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M382.5 144.0V92.4H395.3V101.5H395.8Q397.5 97.3 401.05 94.25Q404.6 91.19999999999999 410.9 91.19999999999999Q418.5 91.19999999999999 423.25 96.25Q428.0 101.3 428.0 110.69999999999999V144.0H415.2V112.5Q415.2 101.3 405.5 101.3Q403.5 101.3 401.7 101.8Q399.9 102.3 398.45 103.35Q397.0 104.4 396.15 105.9Q395.3 107.4 395.3 109.5V144.0Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M500.0 145.2Q491.5 145.2 485.29999999999995 142.55Q479.09999999999997 139.9 475.59999999999997 135.4L483.09999999999997 128.6Q486.3 132.1 490.45 134.0Q494.59999999999997 135.9 500.09999999999997 135.9Q504.9 135.9 507.79999999999995 134.3Q510.7 132.7 510.7 129.4Q510.7 126.6 508.75 125.6Q506.8 124.6 503.59999999999997 124.1L495.3 122.8Q492.09999999999997 122.3 489.04999999999995 121.35Q486.0 120.4 483.65 118.7Q481.3 117.0 479.9 114.35Q478.5 111.69999999999999 478.5 107.9Q478.5 99.8 484.54999999999995 95.5Q490.59999999999997 91.19999999999999 501.2 91.19999999999999Q508.7 91.19999999999999 513.95 93.3Q519.2 95.4 522.6 99.19999999999999L515.9 106.6Q513.7 104.19999999999999 510.05 102.35Q506.4 100.5 500.8 100.5Q491.0 100.5 491.0 106.6Q491.0 109.4 493.0 110.45Q495.0 111.5 498.2 112.0L506.4 113.3Q509.7 113.8 512.75 114.75Q515.8 115.7 518.15 117.4Q520.5 119.1 521.9 121.69999999999999Q523.3 124.3 523.3 128.1Q523.3 136.1 517.15 140.64999999999998Q511.0 145.2 500.0 145.2Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M536.7 70.0H549.5V101.5H550.0Q551.7 97.3 555.25 94.25Q558.8000000000001 91.19999999999999 565.1 91.19999999999999Q572.7 91.19999999999999 577.45 96.25Q582.2 101.3 582.2 110.69999999999999V144.0H569.4000000000001V112.5Q569.4000000000001 101.3 559.7 101.3Q557.7 101.3 555.9000000000001 101.8Q554.1 102.3 552.6500000000001 103.35Q551.2 104.4 550.35 105.9Q549.5 107.4 549.5 109.5V144.0H536.7Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M619.4000000000001 145.2Q613.2 145.2 608.4000000000001 143.3Q603.6 141.4 600.35 137.9Q597.1 134.4 595.4000000000001 129.45Q593.7 124.5 593.7 118.3Q593.7 112.0 595.45 107.0Q597.2 102.0 600.4000000000001 98.5Q603.6 95.0 608.1500000000001 93.1Q612.7 91.19999999999999 618.4000000000001 91.19999999999999Q624.0 91.19999999999999 628.5 93.05Q633.0 94.9 636.1500000000001 98.3Q639.3000000000001 101.69999999999999 641.0 106.5Q642.7 111.3 642.7 117.1V121.3H606.5V122.6Q606.5 128.2 610.0 131.64999999999998Q613.5 135.1 619.8000000000001 135.1Q624.6 135.1 628.05 133.14999999999998Q631.5 131.2 633.8000000000001 128.0L641.1 135.3Q638.3000000000001 139.4 632.95 142.3Q627.6 145.2 619.4000000000001 145.2ZM618.5 100.6Q613.1 100.6 609.8 104.0Q606.5 107.4 606.5 113.0V113.7H629.9000000000001V112.8Q629.9000000000001 107.19999999999999 626.8500000000001 103.89999999999999Q623.8000000000001 100.6 618.5 100.6Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M654.4000000000001 133.9H670.8000000000001V80.1H654.4000000000001V70.0H683.6V133.9H700.1V144.0H654.4000000000001Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/><path class="nsl-tr" pathLength="100" d="M713.4000000000001 133.9H729.8000000000001V80.1H713.4000000000001V70.0H742.6V133.9H759.1V144.0H713.4000000000001Z" fill="none" stroke="#f3e8ff" stroke-width="1.8" stroke-linecap="round"/></g><g class="nsl-door"><g opacity=".46" filter="url(#nsl-gBig)"><use href="#nsl-gd"/></g><g opacity=".72" filter="url(#nsl-gMid)"><use href="#nsl-gd"/></g><rect x="773.20" y="64.00" width="58.00" height="92.00" rx="9.00" fill="none" stroke="#22d3ee" stroke-opacity=".5" stroke-width="1.6"/><rect x="777.20" y="68.00" width="50.00" height="84.00" rx="5.00" fill="#22d3ee" stroke="#7af3ff" stroke-width="1.6"/><rect class="nsl-tr nsl-tr-door" pathLength="100" x="773.20" y="64.00" width="58.00" height="92.00" rx="9.00" fill="none" stroke="#7af3ff" stroke-width="2.4" filter="url(#nsl-gTr)"/></g></svg>
   </a>
       </div>
-
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">San Francisco</span></nav>
+      <p class="sub">Neon Shell Agency (NSA)</p>
+      <nav class="sf-page-nav" aria-label="San Francisco page">
+        <a href="/">Home</a>
+        <span aria-current="page">San Francisco</span>
+        <a href="/#faq">Questions</a>
+      </nav>
       <p class="tagline">Sell the moment. We bring the truck.</p>
       <h1 class="glow">LED Billboard Trucks in San Francisco</h1>
-      <p class="sf-lead">Neon Shell rents LED billboard trucks and CyberDeck '25 Screens with a driver for San Francisco and the Bay Area. Both LED billboard trucks and CyberDeck '25 Screens are available in San Francisco. Every booking includes the truck, a driver, 8–12 hours of looped playback, GPS tracking and photo proof. San Francisco has specific rules for advertising vehicles on its streets, so we plan every SF request around those rules and confirm what works for your dates before you book.</p>
+      <p class="sf-lead">Neon Shell rents LED billboard trucks and CyberDeck '25 Screens with a driver for San Francisco and the Bay Area. Both are available in San Francisco. Every booking includes the truck, a driver, 8–12 hours of looped playback, GPS tracking and photo proof. San Francisco has specific rules for advertising vehicles on its streets, so we plan every SF request around those rules and confirm what works for your dates before you book.</p>
       <div class="cta-row">
         <a class="cta beeper" href="/#quote">Request a San Francisco quote</a>
         <a class="cta cta-secondary" href="tel:+14244242034" aria-label="Call (424) 424-2034">(424) 424-2034</a>
       </div>
       <p class="email-vis"><a href="mailto:sales@neonshellagency.com">sales@neonshellagency.com</a></p>
-      <p class="sub">Neon Shell Agency (NSA)</p>
     </header>
 
-    <section>
-      <h2>LED billboard trucks and CyberDeck '25 Screens</h2>
-      <article class="card">
-        <h3>LED billboard truck</h3>
-        <p>An LED billboard truck is a truck carrying bright LED video screens that play your ad on a loop. Neon Shell trucks run parked or mobile and come with a driver.</p>
-      </article>
-      <article class="card" style="margin-top:1rem;">
-        <h3>CyberDeck '25 Screens</h3>
-        <p>CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. CyberDeck '25 Screens is available in San Francisco. It includes the truck, a driver, GPS tracking and photo proof. <a href="/#cyberdeck">CyberDeck '25 Screens</a></p>
-      </article>
+    <figure class="hero-trucks" style="max-width:640px;margin-left:auto;margin-right:auto;">
+      <picture>
+      <source type="image/webp" srcset="/assets/cyberdeck-truck-800.webp 800w, /assets/cyberdeck-truck.webp 1024w" sizes="(max-width: 640px) 100vw, 640px">
+      <img
+        src="/assets/cyberdeck-truck.jpg"
+        srcset="/assets/cyberdeck-truck-800.jpg 800w, /assets/cyberdeck-truck.jpg 1024w"
+        sizes="(max-width: 640px) 100vw, 640px"
+        alt="Rent CyberDeck for your event: Neon Shell giant LED screen truck at a night festival"
+        width="1024"
+        height="1024"
+        fetchpriority="high"
+      >
+    </picture>
+    </figure>
+
+    <section class="sf-copy" aria-labelledby="sf-formats-h">
+      <h2 id="sf-formats-h">LED billboard trucks and CyberDeck '25 Screens</h2>
+      <h3>LED billboard truck</h3>
+      <p>An LED billboard truck is a truck carrying bright LED video screens that play your ad on a loop. Neon Shell trucks run parked or mobile and come with a driver.</p>
+      <h3>CyberDeck '25 Screens</h3>
+      <p><a href="/#cyberdeck">CyberDeck '25 Screens</a> is available in San Francisco. It is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. It includes the truck, a driver, GPS tracking and photo proof.</p>
       <h3>Ways to run it</h3>
-      <div class="formats">
-        <article class="card">
-          <h3>Anchor</h3>
-          <p>Parked at a venue gate, storefront, launch line or fan zone.</p>
-        </article>
-        <article class="card">
-          <h3>Cruise</h3>
-          <p>Mobile loops by neighborhood, freeway and daypart.</p>
-        </article>
-        <article class="card">
-          <h3>Convoy</h3>
-          <p>Two or more trucks in formation for a full takeover.</p>
-        </article>
-        <article class="card">
-          <h3>CyberDeck '25 Screens</h3>
-          <p>The fold-out event screen.</p>
-        </article>
-      </div>
+      <ul>
+        <li><strong>Anchor:</strong> parked at a venue gate, storefront, launch line or fan zone.</li>
+        <li><strong>Cruise:</strong> mobile loops by neighborhood, freeway and daypart.</li>
+        <li><strong>Convoy:</strong> two or more trucks in formation for a full takeover.</li>
+        <li><strong>CyberDeck '25 Screens:</strong> the fold-out event screen.</li>
+      </ul>
       <p>Which of these fits a San Francisco date depends on the location, the message and SF rules. We confirm that with you before booking.</p>
     </section>
 
-    <section>
-      <h2>San Francisco conference weeks and events</h2>
+    <section class="sf-copy" aria-labelledby="sf-events-h">
+      <h2 id="sf-events-h">San Francisco conference weeks and events</h2>
       <p>Conference weeks bring large business crowds to San Francisco. Here are the dates and venues we checked on December 21, 2026. Always confirm details with the event organizer.</p>
       <h3>J.P. Morgan Healthcare Conference: January 11–14, 2027</h3>
       <p>The 45th Annual J.P. Morgan Healthcare Conference takes place January 11–14, 2027 in San Francisco. It is invitation only. Several other healthcare partnering events run the same week around Union Square. If you are planning visibility around JPM week, tell us your dates, target locations and message and we will tell you what is possible under SF rules. Source: <a href="https://www.jpmorgan.com/about-us/events-conferences/health-care-conference">J.P. Morgan Healthcare Conference</a>.</p>
@@ -1140,8 +1196,8 @@
       <h3>Union Square</h3>
       <p>Union Square is a shopping and hotel district where conference-week meetings, dinners and side events cluster, including during JPM week.</p>
       <h3>2027 San Francisco conference calendar</h3>
-      <div class="sf-table-wrap">
-        <table class="sf-table">
+      <div class="cal-wrap">
+        <table class="cal-table">
           <thead>
             <tr><th>Event</th><th>Dates</th><th>Venue</th></tr>
           </thead>
@@ -1158,8 +1214,8 @@
       <p>Neon Shell's SF Bay Area market also covers the wider region. Cities outside San Francisco, such as San Jose, Santa Clara and Oakland, have their own rules, which we check for your route.</p>
     </section>
 
-    <section>
-      <h2>San Francisco street rules for advertising vehicles</h2>
+    <section class="sf-copy" aria-labelledby="sf-rules-h">
+      <h2 id="sf-rules-h">San Francisco street rules for advertising vehicles</h2>
       <p>San Francisco regulates advertising vehicles. Here is a plain-language summary of two city code sections, checked December 21, 2026:</p>
       <ul>
         <li><strong>SF Police Code § 680 (Advertising vehicles prohibited on city streets)</strong> prohibits operating commercial advertising vehicles on San Francisco streets. It states that it is not meant to regulate non-commercial speech. <a href="https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-2125">Read § 680</a></li>
@@ -1168,29 +1224,29 @@
       <p>What this means for planning: tell us where you want to be seen, on what dates and what your message is. We will confirm what is possible for your request before you book. This is a summary, not legal advice.</p>
     </section>
 
-    <section>
-      <h2>How booking works</h2>
+    <section class="sf-copy" aria-labelledby="sf-booking-h">
+      <h2 id="sf-booking-h">How booking works</h2>
       <ol class="steps">
         <li data-n="1."><span class="step-t">Quote</span><span class="step-d">Tell us your market, dates and goal. We reply with a quote.</span></li>
         <li data-n="2."><span class="step-t">Hold</span><span class="step-d">We hold a truck and driver for your dates.</span></li>
         <li data-n="3."><span class="step-t">Confirm</span><span class="step-d">Lock in the booking, the schedule and the route or parking spot.</span></li>
         <li data-n="4."><span class="step-t">Approve</span><span class="step-d">Send your creative and sign off on it before it runs.</span></li>
         <li data-n="5."><span class="step-t">Ride</span><span class="step-d">Your driver runs the truck with your ad on loop.</span></li>
-        <li data-n="6."><span class="step-t">Report</span><span class="step-d">You get the GPS tracking and photo proof from your run.</span></li>
+        <li data-n="6."><span class="step-t">Report</span><span class="step-d">You get GPS tracking and photo proof from your run.</span></li>
       </ol>
       <p>Same-day booking is possible when a truck is open. For conference weeks, earlier is better.</p>
     </section>
 
-    <section>
-      <h2>What shapes your quote</h2>
+    <section class="sf-copy" aria-labelledby="sf-quote-shape-h">
+      <h2 id="sf-quote-shape-h">What shapes your quote</h2>
       <p>Your quote depends on the hours, the format, the number of trucks, your dates and whether you bring creative or want us to handle it. Bring your own creative or let us do it for you, and creative can be swapped mid-run.</p>
     </section>
 
-    <section class="faq-sec" id="faq" aria-labelledby="faq-h">
+    <section class="faq-sec sf-copy" id="faq" aria-labelledby="faq-h">
       <h2 id="faq-h">San Francisco FAQ</h2>
       <details open>
-        <summary><h3>Can I rent an LED billboard truck in San Francisco?</h3></summary>
-        <p>Neon Shell rents LED billboard trucks and CyberDeck '25 Screens with a driver for San Francisco and the Bay Area. Both are available in San Francisco. Because San Francisco regulates advertising vehicles on its streets, we confirm what is possible for your location, dates and message before you book.</p>
+        <summary><h3>Can I rent an LED billboard truck or CyberDeck '25 Screens in San Francisco?</h3></summary>
+        <p>Yes. LED billboard trucks and CyberDeck '25 Screens are available in San Francisco and the Bay Area. Because San Francisco regulates advertising vehicles on its streets, we confirm what is possible for your location, dates and message before you book.</p>
       </details>
       <details>
         <summary><h3>What is included?</h3></summary>
@@ -1198,7 +1254,7 @@
       </details>
       <details>
         <summary><h3>What are CyberDeck '25 Screens?</h3></summary>
-        <p>CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. CyberDeck '25 Screens is available in San Francisco. It includes the truck, a driver, GPS tracking and photo proof.</p>
+        <p>CyberDeck '25 Screens is available in San Francisco. It is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. It includes the truck, a driver, GPS tracking and photo proof.</p>
       </details>
       <details>
         <summary><h3>Are billboard trucks allowed on San Francisco streets?</h3></summary>
@@ -1222,11 +1278,10 @@
       </details>
     </section>
 
-    <section>
-      <h2>Get a San Francisco quote</h2>
+    <section class="sf-copy" aria-labelledby="sf-cta-h">
+      <h2 id="sf-cta-h">Get a San Francisco quote</h2>
       <p>Tell us your dates, locations and goal. <a href="/#quote">Request a quote</a> · Call (424) 424-2034 · Email <a href="mailto:sales@neonshellagency.com">sales@neonshellagency.com</a></p>
       <p><a href="/">Neon Shell home</a> · Markets: SF Bay Area, Los Angeles, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas</p>
-      <p><a href="/#faq">Questions</a></p>
       <div class="cta-pair">
         <a class="cta" href="/#quote">Request a quote</a>
         <a class="cta cta-secondary" href="tel:+14244242034" aria-label="Call (424) 424-2034">(424) 424-2034</a>
@@ -1235,12 +1290,12 @@
 
     <footer>
       <p class="quote glow">The medium is the message</p>
-      <p class="market-links">Markets: <a href="/san-francisco/">San Francisco</a></p>
+      <p class="markets-nav">Markets: <a href="/san-francisco/">San Francisco</a></p>
       <div class="cta-row">
         <a class="cta cta-call-glow" href="tel:+14244242034" aria-label="Call (424) 424-2034">(424) 424-2034</a>
         <a class="cta" href="/#quote">Request a Quote</a>
       </div>
-      <p class="email-vis"><a href="mailto:sales@neonshellagency.com">sales@neonshellagency.com</a></p>
+      <p class="email-vis"><a href="mailto:sales@neonshellagency.com?subject=LED%20truck%20quote%20request&body=Name%3A%0ACompany%3A%0APhone%3A%0ACity%2Fmarket%3A%0ADate%28s%29%3A%0AHours%20needed%3A%0ACampaign%20details%3A">sales@neonshellagency.com</a></p>
       <p class="sub">Neon Shell Agency (NSA)</p>
       <div class="social" style="display:flex;justify-content:center;gap:0.75rem"><a class="x-link" href="https://x.com/NeonShellAgency" target="_blank" rel="noopener noreferrer" aria-label="Neon Shell on X"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="x-link" href="https://www.instagram.com/neonshellagency" target="_blank" rel="noopener noreferrer" aria-label="Neon Shell on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a></div>
       <p class="domain">neonshellagency.com</p>
